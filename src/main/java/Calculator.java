@@ -21,10 +21,9 @@ public class Calculator {
     }
 
     public int solver(){
-        int sum = add(1, 4);
+        int sum = add(5, 4);
         int dif = dif(sum, 8);
-        int div = div(dif, sum);
-
-        return times(div, dif);
+        int div = div(dif, 1);
+        return times(div, sum);
     }
 }
