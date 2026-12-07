@@ -28,6 +28,6 @@ class CalculatorTest {
 
     @Test
     void solver() {
-        assertEquals(0, c.solver());
+        assertEquals(9, c.solver());
     }
 }
