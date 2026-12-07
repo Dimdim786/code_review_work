@@ -1,30 +1,17 @@
 public class Calculator {
-
     public int add(int a, int b){
-        return a + b;
+        //TODO inser your realisation in method add
     }
-
     public int dif(int a, int b){
-        return a - b;
+        //TODO inser your realisation in method dif
     }
-
     public int div(int a, int b){
-        if (b == 0) {
-            throw new ArithmeticException("Division is not allowed");
-        }
-
-        return a / b;
+        //TODO inser your realisation in method div
     }
-
     public int times(int a, int b){
-       return a * b;
+        //TODO inser your realisation in method times
     }
-
     public int solver(){
-        int sum = add(1, 4);
-        int dif = dif(sum, 8);
-        int div = div(dif, sum);
-
-        return times(div, dif);
+        //TODO inser your realisation in method solver
     }
 }

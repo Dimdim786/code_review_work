@@ -4,30 +4,28 @@ import static org.junit.jupiter.api.Assertions.*;
 
 class CalculatorTest {
 
-    Calculator c = new Calculator();
-
     @Test
     void add() {
-        assertEquals(3, c.add(1, 2));
+        //TODO inser your realisation in test-method add
     }
 
     @Test
     void dif() {
-        assertEquals(4, c.dif(6, 2));
+        //TODO inser your realisation in test-method dif
     }
 
     @Test
     void div() {
-        assertEquals(5, c.div(25, 5));
+        //TODO inser your realisation in test-method div
     }
 
     @Test
     void times() {
-        assertEquals(4, c.times(2, 2));
+        //TODO inser your realisation in test-method times
     }
 
     @Test
     void solver() {
-        assertEquals(0, c.solver());
+        //TODO inser your realisation in test-method solver
     }
 }
